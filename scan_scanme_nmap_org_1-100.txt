@@ -1,0 +1,6 @@
+=== SCAN RESULTS ===
+Target: scanme.nmap.org (45.33.32.156)
+Port range: 1-100
+Open ports: 22, 80
+Total open: 2
+Date: 2026-04-02 12:40:06
